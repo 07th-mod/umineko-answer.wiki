@@ -10,6 +10,7 @@ Welcome to the umineko-answer wiki!
 | cgs                    | -| in progress  | 
 | sprites                | -| complete?   |  
 | zoom sprites           | -| complete, need script update |
+| videos           | -| in progress. requires updated .exe |
 
 # Script Reference
 
