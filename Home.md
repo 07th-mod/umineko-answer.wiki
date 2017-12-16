@@ -5,7 +5,7 @@ Welcome to the umineko-answer wiki!
 | ------------- |:-------------:|------------| 
 | script (voices only) | [github link](https://github.com/07th-mod/umineko-answer/blob/master/voices-only/0.utf) | Complete?|
 | script (sprites+bg+cg) | -      | in progress |
-| backgrounds            | -| in progress  |
+| backgrounds            | [backgrounds, need strip cgs](https://mega.nz/#F!wWJz0I4L!bxvEkRlbyqkEVnLM82Uvow)| in progress  |
 | effects                | [partial effects](https://mega.nz/#!FcZzgCoB!sVHJ94PyeCnVX1FEjg6bnXegqyCLg5e-aOQKSGkjWuI) | in progress  |  
 | cgs                    | -| in progress  | 
 | sprites                | -| complete?   |  
