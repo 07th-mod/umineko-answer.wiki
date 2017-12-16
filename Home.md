@@ -1,6 +1,17 @@
 Welcome to the umineko-answer wiki!
 
-Script Reference
+# Files
+| Name       | URL/procedure    | status|
+| ------------- |---------------|------------| 
+| script (voices only) | [github link](https://github.com/07th-mod/umineko-answer/blob/master/voices-only/0.utf) | Complete?|
+| script (sprites+bg+cg) | -      | in progress |
+| backgrounds            | -| in progress  |
+| effects                | -| in progress  |  
+| cgs                    | -| in progress  | 
+| sprites                | -| complete?   |  
+| zoom sprites           | -| complete, need script update |
+
+# Script Reference
 
 
 ### setLangString setLangStringC / setKakeraMemoryString
