@@ -9,7 +9,7 @@ Welcome to the umineko-answer wiki!
 | effects                | [partial effects](https://mega.nz/#!FcZzgCoB!sVHJ94PyeCnVX1FEjg6bnXegqyCLg5e-aOQKSGkjWuI) | in progress  |  
 | cgs                    | -| in progress  | 
 | sprites                | [PS3 Sprites](https://github.com/07th-mod/resources/releases/download/Bern/UminekoSprites.zip) | complete?   |  
-| zoom sprites           |[PS3 Zooms](https://github.com/07th-mod/resources/releases/download/Bern/UminekoZoom.zip) complete, need script update |
+| zoom sprites           |[PS3 Zooms](https://github.com/07th-mod/resources/releases/download/Bern/UminekoZoom.zip) |complete, need script update |
 | videos           | -| in progress. requires updated .exe |
 
 # Script Reference
