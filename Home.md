@@ -8,7 +8,7 @@ Welcome to the umineko-answer wiki!
 | backgrounds            | [backgrounds, need strip cgs](https://mega.nz/#F!wWJz0I4L!bxvEkRlbyqkEVnLM82Uvow)| in progress  |
 | effects                | [partial effects](https://mega.nz/#!FcZzgCoB!sVHJ94PyeCnVX1FEjg6bnXegqyCLg5e-aOQKSGkjWuI) | in progress  |  
 | cgs                    | -| in progress  | 
-| sprites                | -| complete?   |  
+| sprites                | [PS3 Sprites](https://github.com/07th-mod/resources/releases/download/Bern/UminekoSprites.zip) | complete?   |  
 | zoom sprites           | -| complete, need script update |
 | videos           | -| in progress. requires updated .exe |
 
