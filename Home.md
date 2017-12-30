@@ -1,6 +1,6 @@
 # This page is for developers. If you are not a developer, click the below link for installation instructions:
 
-https://github.com/07th-mod/guide/wiki/Umineko-Part-1---Voice-and-Graphics-Patch
+https://github.com/07th-mod/guide/wiki/Umineko-Getting-started
 
 ----
 
