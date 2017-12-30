@@ -1,4 +1,8 @@
-Welcome to the umineko-answer wiki!
+# This page is for developers. If you want to install the patch click the below link for instructions:
+
+https://github.com/07th-mod/guide/wiki/Umineko-Part-1---Voice-and-Graphics-Patch
+
+----
 
 # Script Reference
 
