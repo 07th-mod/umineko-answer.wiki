@@ -1,5 +1,22 @@
 # Script Reference
 
+### Transparency modes for .BMP images
+
+I was trying to fix something in the game and couldn't get a plain white .bmp image to display. This was because I misunderstood how the transparency of images are loaded:
+
+    For .PNG files, it just uses the .png alpha channel (I think...)
+    For .BMP files, it uses the following (see the 'lsp' function'):
+
+    l - for 'leftup'; the color of the top-left pixel will be used as the transparent color
+    r - for 'rightup'; the color of the top-right pixel will be used as the transparent color
+    c - for 'copy'; shows the image as-is, no transparency settings
+    a - for 'alphablend'; the right half of the image contains alpha-level data for the left half
+    m(filename) - for 'mask'; uses the given file as alpha-level data for the main image
+
+These are the tags that you have before each filename...took me until now to realize what they were for. This means that if you have a plain white .bmp image, it will show as transparent with the default settings since it uses the top left pixel value as the alpha color.
+
+I'll have to scan through the script and check if. Also, if anyone has added some .bmp images, would be agood idea to check those too (not sure how to go about chking it...). Luckily it's mainly the GUI which uses the .bmp images.
+
 ### setLangString setLangStringC / setKakeraMemoryString
 
 These functions are used when images are language dependent. For example below:
