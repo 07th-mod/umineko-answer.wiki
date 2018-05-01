@@ -1,4 +1,4 @@
-If you start the game with --debug, it will open the following folder in windows explorer:
+If you start the game with `Umineko1to4 --debug`, it will open the following folder in windows explorer:
 
 `C:\Users\[CURRENT_USER]\AppData\Roaming\Ponscripter`
 
@@ -16,4 +16,4 @@ effect No. 50 is not implemented. Crossfade is substituted for that.
 This may be useful for debugging, especially if the game crashes (as it will not give you any error message).
 
 
-Linux will automatically output to stdout, when launched from the console, but windows doesn't.
+Linux will automatically output to stdout, when launched from the console (windows doesn't - it requires the above flag).
