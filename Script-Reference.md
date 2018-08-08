@@ -1,5 +1,22 @@
 # Script Reference
 
+### General notes about pixel coordinates
+
+Since the original game was 640x480, and the new game was targeted for a resolution of 1280x960, many functions which take in, for example, a pixel coordinate of 640, will actually result in a pixel coordinate of 1280 (that is, the game will internally double a lot of arguments relating to pixel coordinates). There are also things like if you prefix ':b;' to an image's path, the image will be loaded with 1:1 scaling, but if you don't use the prefix, the image will be scaled 2x upon loading.
+
+### The lsp_var commands and smilar
+
+After trying to [fix this issue](https://github.com/07th-mod/umineko-question/issues/90), I found the following:
+- all of the `lsp_var_*` (Load Sprite where the Variable is specified) commands eventually call the `lspnewold_trans` (**Load Sprite New Old Transparent**) with different arguments
+- The lspnewold_trans contains code to center sprites (called by functions like `*lsp_var_center`. However they've done something a bit special (which mainly affects the Question arcs):
+    - To have the same lsp commands work for the base sprites AND the pachinko sprites, they made the lspNewOld_trans function do the following:
+        - load the old sprite ALWAYS (even if you are on 'new sprites mode')
+        - load the new sprite, only if you are on 'new sprites mode'
+        - if centering is enabled and you are rendering the New Sprites (for example, from `lsp_var_center` with new sprites ON), the center coordinate is calculated as (XCoordinate - OldSpriteCenter + NewSpriteCenter). 
+        - also, normally to find the center of a sprite, you divide by 2. However, due to the pixel doubling in this new version of the game, the sprite's width and height are divided by 2 * 2 = divided by 4.
+    - Functions like `*lsp_var` which don't center the sprites are unaffected, as they work in raw pixel coordinates (HOWEVER remember that pixel coordinates are multiplied by 2 internally by the game engine)
+
+
 ### Transparency modes for .BMP images
 
 I was trying to fix something in the game and couldn't get a plain white .bmp image to display. This was because I misunderstood how the transparency of images are loaded:
